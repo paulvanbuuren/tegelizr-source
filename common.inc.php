@@ -827,6 +827,8 @@ function filtertext( $text = '', $dogeintje = true ) {
 		$text = preg_replace( "/Baudet/i", "Lavendelnazi", trim( $text ) );
 		$text = preg_replace( "/Thierry Baudet/i", "Lavendelnazi", trim( $text ) );
 		$text = preg_replace( "/Baudet/i", "Lavendelnazi", $text );
+		$text = preg_replace( "/kar tel/i", "kartel", $text );
+		$text = preg_replace( "/rus land/i", "België", $text );
 		$text = preg_replace( '/\bkartelliaan\b/i', 'kwartel', trim( $text ) );
 		$text = preg_replace( '/\bkartel\b/i', 'kwartel', trim( $text ) );
 		$text = preg_replace( '/\bremigratie\b/i', 'teringracist', trim( $text ) );
