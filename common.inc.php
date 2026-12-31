@@ -732,6 +732,10 @@ function filtertext( $text = '', $dogeintje = true ) {
 
 		$text = preg_replace( "/satanisch/i", "STATANISCH", $text );
 
+		$text = preg_replace( '/\bpoe tin\b/i', 'je moeder', $text );
+		$text = preg_replace( '/\bdemmink\b/i', 'je moeder', $text );
+		$text = preg_replace( '/\bvrijmetselaars\b/i', 'roomboterbabbelaars', $text );
+		$text = preg_replace( '/\bsatanisten\b/i', 'heideroosjes', $text );
 		$text = preg_replace( '/Donald Trump/i', 'bifi worstjes', $text );
 		$text = preg_replace( '/\bTrump\b/i', 'bifi worstjes', $text );
 		$text = preg_replace( "/satan/i", "Donald Trump", $text );
